@@ -1,0 +1,32 @@
+{
+  "name": "wexp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-virtuoso": "^4.18.27"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  },
+  "type": "module",
+  "description": "Replay an exported WhatsApp chat in your browser, WhatsApp Web style. 100% local.",
+  "license": "MIT"
+}

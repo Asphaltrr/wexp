@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* WhatsApp Web palette. Light values here, dark values in .dark below. */
+@theme {
+  --color-wa-app: #f0f2f5;
+  --color-wa-side: #ffffff;
+  --color-wa-panel: #f0f2f5;
+  --color-wa-chat: #efeae2;
+  --color-wa-in: #ffffff;
+  --color-wa-out: #d9fdd3;
+  --color-wa-text: #111b21;
+  --color-wa-title: #41525d;
+  --color-wa-muted: #667781;
+  --color-wa-faint: #8696a0;
+  --color-wa-icon: #54656f;
+  --color-wa-border: #e9edef;
+  --color-wa-divider: #d1d7db;
+  --color-wa-dash: #c5cdd2;
+  --color-wa-hover: #f5f6f6;
+  --color-wa-active: #f0f2f5;
+  --color-wa-press: rgb(0 0 0 / 0.05);
+  --color-wa-chip: #ffffff;
+  --color-wa-chip-text: #54656f;
+  --color-wa-system: #ffeecd;
+  --color-wa-system-text: #54656f;
+  --color-wa-doc-in: #f5f6f6;
+  --color-wa-doc-out: #d1f4cc;
+  --color-wa-link: #027eb5;
+  --color-wa-error: #ea0038;
+  --color-wa-avatar: #dfe5e7;
+  --color-wa-track: #d1d7db;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-wa-app: #222e35;
+  --color-wa-side: #111b21;
+  --color-wa-panel: #202c33;
+  --color-wa-chat: #0b141a;
+  --color-wa-in: #202c33;
+  --color-wa-out: #005c4b;
+  --color-wa-text: #e9edef;
+  --color-wa-title: #e9edef;
+  --color-wa-muted: #8696a0;
+  --color-wa-faint: #8696a0;
+  --color-wa-icon: #aebac1;
+  --color-wa-border: #222d34;
+  --color-wa-divider: #313d45;
+  --color-wa-dash: #3b4a54;
+  --color-wa-hover: #202c33;
+  --color-wa-active: #2a3942;
+  --color-wa-press: rgb(255 255 255 / 0.08);
+  --color-wa-chip: #182229;
+  --color-wa-chip-text: #8696a0;
+  --color-wa-system: #182229;
+  --color-wa-system-text: #ffd279;
+  --color-wa-doc-in: #1d282f;
+  --color-wa-doc-out: #025144;
+  --color-wa-link: #53bdeb;
+  --color-wa-error: #f15c6d;
+  --color-wa-avatar: #6a7175;
+  --color-wa-track: #3b4a54;
+}
+
+body {
+  margin: 0;
+  color: var(--color-wa-text);
+  background: var(--color-wa-app);
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, "Lucida Grande", Arial, Ubuntu, Cantarell, "Fira Sans",
+    sans-serif;
+}
+
+/* Voice note progress bar */
+.wa-range {
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  cursor: pointer;
+  background: linear-gradient(to right, var(--color-wa-faint) var(--p), var(--color-wa-track) var(--p));
+}
+.wa-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #00a884;
+}
+.wa-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: #00a884;
+}
